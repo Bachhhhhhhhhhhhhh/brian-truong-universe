@@ -63,7 +63,7 @@ function localSignalApiPlugin(): Plugin {
                   ok: false,
                   needsActivation,
                   message: needsActivation
-                    ? 'FormSubmit vừa gửi email kích hoạt tới bachtruong29062005@gmail.com — Bách chỉ cần mở Gmail bấm "Activate Form" 1 lần duy nhất, sau đó mọi tin nhắn sẽ vào thẳng hộp thư!'
+                    ? 'FormSubmit vừa gửi email kích hoạt tới bachtruong29062005@gmail.com. Bách chỉ cần mở Gmail bấm "Activate Form" 1 lần duy nhất, sau đó mọi tin nhắn sẽ vào thẳng hộp thư!'
                     : msg,
                 })
               );
