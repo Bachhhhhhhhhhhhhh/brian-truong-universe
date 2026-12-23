@@ -16,7 +16,14 @@ import {
   Send,
   Sparkles,
 } from 'lucide-react';
-import { BRIAN_PROFILE, CHAPTERS, HIGHLIGHT_DROPS } from './data/brian';
+import {
+  BRIAN_PROFILE,
+  CHAPTERS,
+  HIGHLIGHT_DROPS,
+  HUMAN_CHAPTERS,
+  HUMAN_DROPS,
+  HUMAN_PROFILE,
+} from './data/brian';
 import { Starfield } from './components/Starfield';
 import { StoryRoom } from './components/StoryRoom';
 
@@ -62,8 +69,14 @@ export function App() {
     return () => observer.disconnect();
   }, [activeChapterSlug]);
 
+  const isHumanMode = era === 'editorial-dossier';
+  const currentChapters = isHumanMode ? HUMAN_CHAPTERS : CHAPTERS;
+  const currentDrops = isHumanMode ? HUMAN_DROPS : HIGHLIGHT_DROPS;
+  const currentProfile = isHumanMode ? HUMAN_PROFILE : BRIAN_PROFILE;
+  const currentEditionLabel = isHumanMode ? 'The Human Side' : "Brian's Universe";
+
   const activeChapter = activeChapterSlug
-    ? CHAPTERS.find((c) => c.slug === activeChapterSlug) ?? null
+    ? currentChapters.find((c) => c.slug === activeChapterSlug) ?? null
     : null;
 
   const openChapter = (slug: string) => {
@@ -195,21 +208,21 @@ export function App() {
               className={!activeChapterSlug && activeNav === 'about' ? 'active' : ''}
               onClick={() => handleNavJump('about')}
             >
-              About
+              {isHumanMode ? 'The story' : 'About'}
             </a>
             <a
               href="#universe"
               className={!activeChapterSlug && activeNav === 'universe' ? 'active' : ''}
               onClick={() => handleNavJump('universe')}
             >
-              Universe
+              {isHumanMode ? 'Reflections' : 'Universe'}
             </a>
             <a
               href="#highlights"
               className={!activeChapterSlug && activeNav === 'highlights' ? 'active' : ''}
               onClick={() => handleNavJump('highlights')}
             >
-              Highlights
+              {isHumanMode ? 'Visual diary' : 'Highlights'}
             </a>
             <a
               href="#connect"
@@ -238,7 +251,10 @@ export function App() {
             type="button"
             className="album-pill"
             aria-current={era === 'brian-universe' ? 'page' : undefined}
-            onClick={() => setEra('brian-universe')}
+            onClick={() => {
+              setEra('brian-universe');
+              setActiveChapterSlug(null);
+            }}
           >
             Brian's Universe
           </button>
@@ -246,15 +262,20 @@ export function App() {
             type="button"
             className="album-pill"
             aria-current={era === 'editorial-dossier' ? 'page' : undefined}
-            onClick={() => setEra('editorial-dossier')}
+            onClick={() => {
+              setEra('editorial-dossier');
+              setActiveChapterSlug(null);
+            }}
           >
-            Editorial Dossier
+            The Human Side
           </button>
         </nav>
 
         {activeChapter ? (
           <StoryRoom
             chapter={activeChapter}
+            chapters={currentChapters}
+            editionLabel={currentEditionLabel}
             onBack={() => {
               setActiveChapterSlug(null);
               window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -268,20 +289,22 @@ export function App() {
               <div className="hero-copy">
                 <div className="eyebrow">
                   <Radio size={14} />
-                  <span>{BRIAN_PROFILE.eyebrow}</span>
+                  <span>{currentProfile.eyebrow}</span>
                 </div>
 
                 <h1>
-                  {BRIAN_PROFILE.heroLine1}
-                  <span>{BRIAN_PROFILE.heroLine2}</span>
+                  {currentProfile.heroLine1}
+                  <span>{currentProfile.heroLine2}</span>
                 </h1>
 
-                <p className="hero-lead">{BRIAN_PROFILE.heroLead}</p>
+                <p className="hero-lead">{currentProfile.heroLead}</p>
 
                 <div className="hero-actions">
                   <a href="#universe" className="primary-cta">
                     <Sparkles size={17} />
-                    <span>Explore Constellation</span>
+                    <span>
+                      {isHumanMode ? 'Đọc lát cắt con người' : 'Explore Constellation'}
+                    </span>
                   </a>
                   <a
                     href={BRIAN_PROFILE.facebookUrl}
@@ -304,7 +327,7 @@ export function App() {
                 </div>
 
                 <div className="hero-metrics">
-                  {BRIAN_PROFILE.heroMetrics.map((m) => (
+                  {currentProfile.heroMetrics.map((m) => (
                     <div key={m.label} className="metric-box">
                       <strong>{m.value}</strong>
                       <span>{m.label}</span>
@@ -315,12 +338,8 @@ export function App() {
 
               <aside className="hero-card">
                 <img
-                  src={
-                    era === 'editorial-dossier'
-                      ? '/images/brian-editorial.jpg'
-                      : '/images/brian-hero.jpg'
-                  }
-                  alt="Trương Thế Bách (Brian) at FPT Youth Talent"
+                  src={isHumanMode ? '/images/brian-editorial.jpg' : '/images/brian-hero.jpg'}
+                  alt="Trương Thế Bách (Brian)"
                   className="hero-card-img"
                 />
                 <div className="floating-note" aria-hidden="true">
@@ -333,12 +352,14 @@ export function App() {
                 <div className="hero-card-content">
                   <span className="album-badge">
                     <Sparkles size={13} />
-                    <span>{BRIAN_PROFILE.heroCardBadge}</span>
+                    <span>{currentProfile.heroCardBadge}</span>
                   </span>
-                  <h2>{BRIAN_PROFILE.heroCardTitle}</h2>
-                  <p>{BRIAN_PROFILE.heroCardSummary}</p>
+                  <h2>{currentProfile.heroCardTitle}</h2>
+                  <p>{currentProfile.heroCardSummary}</p>
                   <a href="#universe" className="hero-card-link">
-                    <span>Explore milestone universe</span>
+                    <span>
+                      {isHumanMode ? 'Mở nhật ký con người' : 'Explore milestone universe'}
+                    </span>
                     <ArrowUpRight size={16} />
                   </a>
                 </div>
@@ -347,15 +368,15 @@ export function App() {
 
             {/* ABOUT / MISSION LOG */}
             <section id="about" className="section about-grid">
-              <div className="section-kicker">{BRIAN_PROFILE.aboutKicker}</div>
+              <div className="section-kicker">{currentProfile.aboutKicker}</div>
 
               <div className="about-copy">
-                <h2>{BRIAN_PROFILE.aboutHeading}</h2>
-                <p>{BRIAN_PROFILE.aboutBio}</p>
+                <h2>{currentProfile.aboutHeading}</h2>
+                <p>{currentProfile.aboutBio}</p>
               </div>
 
               <div className="feature-grid">
-                {BRIAN_PROFILE.features.map((f) => (
+                {currentProfile.features.map((f) => (
                   <article key={f.title} className="feature-card">
                     {renderFeatureIcon(f.icon)}
                     <h3>{f.title}</h3>
@@ -365,53 +386,82 @@ export function App() {
               </div>
 
               <div className="quote-panel">
-                <blockquote>{BRIAN_PROFILE.quote}</blockquote>
-                <span>{BRIAN_PROFILE.quoteAttribution}</span>
+                <blockquote>{currentProfile.quote}</blockquote>
+                <span>{currentProfile.quoteAttribution}</span>
               </div>
 
-              <div className="credentials-strip">
-                <div className="credential-box">
-                  <h4>Certifications & Credentials</h4>
-                  <div className="pill-cloud">
-                    {BRIAN_PROFILE.certifications.map((cert) => (
-                      <span key={cert} className="mini-pill">
-                        {cert}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-                <div className="credential-box">
-                  <h4>Operations, Data & Engineering Stack</h4>
-                  <div className="pill-cloud">
-                    {[...BRIAN_PROFILE.skills.operations, ...BRIAN_PROFILE.skills.data].map(
-                      (skill) => (
-                        <span key={skill} className="mini-pill">
-                          {skill}
+              {isHumanMode ? (
+                <div className="credentials-strip">
+                  <div className="credential-box">
+                    <h4>Những điều Bách tò mò &amp; yêu thích</h4>
+                    <div className="pill-cloud">
+                      {HUMAN_PROFILE.curiosities.map((item) => (
+                        <span key={item} className="mini-pill">
+                          {item}
                         </span>
-                      )
-                    )}
+                      ))}
+                    </div>
+                  </div>
+                  <div className="credential-box">
+                    <h4>Những mảnh ghép đời thường</h4>
+                    <div className="pill-cloud">
+                      {HUMAN_PROFILE.everydayPieces.map((item) => (
+                        <span key={item} className="mini-pill">
+                          {item}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
-              </div>
+              ) : (
+                <div className="credentials-strip">
+                  <div className="credential-box">
+                    <h4>Certifications &amp; Credentials</h4>
+                    <div className="pill-cloud">
+                      {BRIAN_PROFILE.certifications.map((cert) => (
+                        <span key={cert} className="mini-pill">
+                          {cert}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="credential-box">
+                    <h4>Operations, Data &amp; Engineering Stack</h4>
+                    <div className="pill-cloud">
+                      {[...BRIAN_PROFILE.skills.operations, ...BRIAN_PROFILE.skills.data].map(
+                        (skill) => (
+                          <span key={skill} className="mini-pill">
+                            {skill}
+                          </span>
+                        )
+                      )}
+                    </div>
+                  </div>
+                </div>
+              )}
             </section>
 
-            {/* MILESTONE CONSTELLATION */}
+            {/* MILESTONE CONSTELLATION / HUMAN REFLECTIONS */}
             <section id="universe" className="section album-section">
               <div className="section-heading">
                 <div>
-                  <div className="section-kicker">MILESTONE CONSTELLATION</div>
-                  <h2>Brian's Universe</h2>
+                  <div className="section-kicker">
+                    {isHumanMode ? 'HUMAN REFLECTIONS' : 'MILESTONE CONSTELLATION'}
+                  </div>
+                  <h2>{isHumanMode ? 'Những lát cắt con người' : "Brian's Universe"}</h2>
                   <p>
-                    13 defining chapters across AI &amp; cloud digital success, corporate supply
-                    chain, technology leadership, banking analytics, public policy, peer-reviewed
-                    research, and ventures.
+                    {isHumanMode
+                      ? '6 lát cắt rất thật về cách Bách lớn lên, suy nghĩ, tự học lại từ đầu, đồng cảm với thế hệ mình và giữ trọn một nguyên tắc sống giản dị — không phải bản CV, mà là một cuốn nhật ký mở.'
+                      : '13 defining chapters across AI & cloud digital success, corporate supply chain, technology leadership, banking analytics, public policy, peer-reviewed research, and ventures.'}
                   </p>
                 </div>
-                <span className="track-count">{CHAPTERS.length} chapters</span>
+                <span className="track-count">
+                  {currentChapters.length} {isHumanMode ? 'reflections' : 'chapters'}
+                </span>
               </div>
 
               <div className="track-grid">
-                {CHAPTERS.map((ch) => (
+                {currentChapters.map((ch) => (
                   <article key={ch.slug} className="track-card">
                     <div className="track-number">{ch.number}</div>
                     <div className="track-body">
@@ -434,7 +484,7 @@ export function App() {
                           onClick={() => openChapter(ch.slug)}
                         >
                           <BookOpen size={14} />
-                          <span>Story & impact</span>
+                          <span>{isHumanMode ? 'Đọc tâm sự' : 'Story & impact'}</span>
                           <ArrowUpRight size={14} />
                         </button>
                         {ch.externalUrl ? (
@@ -457,26 +507,34 @@ export function App() {
               </div>
             </section>
 
-            {/* VISUAL ORBIT / HIGHLIGHTS */}
+            {/* VISUAL ORBIT / VISUAL DIARY */}
             <section id="highlights" className="section videos-section">
               <div className="section-heading">
                 <div>
-                  <div className="section-kicker">VISUAL ORBIT</div>
-                  <h2>Moments, publications + featured drops</h2>
+                  <div className="section-kicker">
+                    {isHumanMode ? 'VISUAL DIARY' : 'VISUAL ORBIT'}
+                  </div>
+                  <h2>
+                    {isHumanMode
+                      ? 'Nhật ký hình ảnh đời thường'
+                      : 'Moments, publications + featured drops'}
+                  </h2>
                 </div>
                 <a
-                  href={BRIAN_PROFILE.githubUrl}
+                  href={isHumanMode ? BRIAN_PROFILE.facebookUrl : BRIAN_PROFILE.githubUrl}
                   target="_blank"
                   rel="noreferrer"
                   className="ghost-cta"
                 >
-                  <Github size={16} />
-                  <span>Open {BRIAN_PROFILE.githubHandle}</span>
+                  {isHumanMode ? <Facebook size={16} /> : <Github size={16} />}
+                  <span>
+                    {isHumanMode ? 'Open Facebook' : `Open ${BRIAN_PROFILE.githubHandle}`}
+                  </span>
                 </a>
               </div>
 
               <div className="video-grid">
-                {HIGHLIGHT_DROPS.map((drop) => (
+                {currentDrops.map((drop) => (
                   <button
                     key={drop.chapterSlug}
                     type="button"
@@ -494,7 +552,7 @@ export function App() {
                       <span className="video-tile-kicker">{drop.kicker}</span>
                       <h3>{drop.title}</h3>
                       <span className="video-tile-cta">
-                        <span>Read story & impact</span>
+                        <span>{isHumanMode ? 'Đọc câu chuyện' : 'Read story & impact'}</span>
                         <ArrowUpRight size={15} />
                       </span>
                     </div>

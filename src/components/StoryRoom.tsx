@@ -7,22 +7,30 @@ import {
   ExternalLink,
   Sparkles,
 } from 'lucide-react';
-import { CHAPTERS, type ChapterItem } from '../data/brian';
+import { type ChapterItem } from '../data/brian';
 
 interface StoryRoomProps {
   chapter: ChapterItem;
+  chapters: ChapterItem[];
+  editionLabel: string;
   onBack: () => void;
   onSelectChapter: (slug: string) => void;
 }
 
-export function StoryRoom({ chapter, onBack, onSelectChapter }: StoryRoomProps) {
+export function StoryRoom({
+  chapter,
+  chapters,
+  editionLabel,
+  onBack,
+  onSelectChapter,
+}: StoryRoomProps) {
   const [scale, setScale] = useState(1);
 
-  const currentIdx = CHAPTERS.findIndex((c) => c.slug === chapter.slug);
-  const prevChapter = currentIdx > 0 ? CHAPTERS[currentIdx - 1] : null;
+  const currentIdx = chapters.findIndex((c) => c.slug === chapter.slug);
+  const prevChapter = currentIdx > 0 ? chapters[currentIdx - 1] : null;
   const nextChapter =
-    currentIdx >= 0 && currentIdx < CHAPTERS.length - 1
-      ? CHAPTERS[currentIdx + 1]
+    currentIdx >= 0 && currentIdx < chapters.length - 1
+      ? chapters[currentIdx + 1]
       : null;
 
   const decreaseFont = () => setScale((s) => Math.max(0.85, Number((s - 0.1).toFixed(2))));
@@ -32,7 +40,7 @@ export function StoryRoom({ chapter, onBack, onSelectChapter }: StoryRoomProps) 
     <div className="room-page" style={{ ['--lyric-scale' as string]: scale }}>
       <button type="button" className="room-breadcrumb" onClick={onBack}>
         <ArrowLeft size={16} />
-        <span>Brian's Universe</span>
+        <span>{editionLabel}</span>
         <span style={{ opacity: 0.5 }}>/</span>
         <span>Chapter {chapter.number}</span>
       </button>
@@ -65,14 +73,10 @@ export function StoryRoom({ chapter, onBack, onSelectChapter }: StoryRoomProps) 
                 <span>THE STORY ROOM</span>
               </div>
               <div className="room-cover-footer">
-                <strong>
-                  Brian's
-                  <br />
-                  Universe
-                </strong>
+                <strong>{editionLabel}</strong>
                 <div className="room-counter">
                   {chapter.number}
-                  <span>/{CHAPTERS.length}</span>
+                  <span>/{chapters.length}</span>
                 </div>
               </div>
             </div>
@@ -119,9 +123,11 @@ export function StoryRoom({ chapter, onBack, onSelectChapter }: StoryRoomProps) 
           </div>
 
           <details className="room-tracklist">
-            <summary>All {CHAPTERS.length} chapters in Brian's Universe</summary>
+            <summary>
+              All {chapters.length} chapters in {editionLabel}
+            </summary>
             <div className="room-tracklist-items">
-              {CHAPTERS.map((c) => (
+              {chapters.map((c) => (
                 <button
                   key={c.slug}
                   type="button"

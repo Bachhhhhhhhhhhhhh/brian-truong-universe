@@ -626,3 +626,266 @@ export const HIGHLIGHT_DROPS: HighlightDrop[] = [
     objectPosition: '50% 24%',
   },
 ];
+
+export const HUMAN_PROFILE = {
+  eyebrow: 'THE HUMAN SIDE · BEYOND THE CV',
+  heroLine1: 'Trương Thế',
+  heroLine2: 'Bách.',
+  heroLead:
+    'Không chỉ là những con số, dự án hay bài nghiên cứu. Đây là con người đứng sau tất cả — một chàng trai Quảng Ninh sinh năm 2005, hay đặt câu hỏi ngược dòng, thích làm những sản phẩm nhỏ dễ thương và tin vào sự tử tế của tri thức.',
+  heroCardBadge: 'Con người · 29.06.2005',
+  heroCardTitle: 'The Human Side',
+  heroCardSummary:
+    '6 lát cắt rất thật về cách Bách lớn lên, suy nghĩ, tự học lại từ đầu, đồng cảm với thế hệ mình và giữ trọn một nguyên tắc sống giản dị.',
+  heroMetrics: [
+    { value: '29.06', label: 'Quảng Ninh · 2005' },
+    { value: '02', label: 'lăng kính nhìn đời' },
+    { value: '01', label: 'nguyên tắc sống' },
+  ],
+  aboutKicker: 'THE STORY',
+  aboutHeading: 'Tôi không bắt đầu từ một khoảnh khắc khai sáng.',
+  aboutBio:
+    'Không có buổi sáng nào tôi thức dậy và biết mình sinh ra để làm gì. Thay vào đó, tôi lớn lên cùng với một câu hỏi dai dẳng mà tôi chưa bao giờ thực sự thoát ra được: tại sao những quyết định tốt trên giấy tờ lại có thể tạo ra những hậu quả tệ trong đời thực? Câu hỏi đó giữ tôi luôn tỉnh táo trước mọi thứ chỉ đẹp trên bề mặt — và dẫn tôi đi tìm ý nghĩa thật sự sau từng con người, từng câu chuyện.',
+  features: [
+    {
+      icon: 'sparkles' as const,
+      title: 'Đứa trẻ của những câu hỏi',
+      description:
+        'Không có tham vọng trở thành người biết tất cả — chỉ giữ một thói quen bền bỉ là luôn hỏi sâu thêm một lớp trước khi gật đầu tin vào điều gì.',
+    },
+    {
+      icon: 'orbit' as const,
+      title: 'Kẻ mộng mơ thích mày mò',
+      description:
+        'Ngoài công việc và nghiên cứu, Bách thích tự code game arcade 1982, làm thiệp tốt nghiệp pixel-art ("Bạn là ai za? Mở thiệp nheee.") và đọc về văn hóa Việt, Đạo Mẫu.',
+    },
+    {
+      icon: 'rocket' as const,
+      title: 'Sự đồng cảm thầm lặng',
+      description:
+        'Ngay cả khi làm nghiên cứu độc lập, đề tài Bách chọn lại là nỗi cô đơn và trầm cảm ở sinh viên Việt Nam — vì sau mọi hệ thống luôn là cảm xúc của con người.',
+    },
+  ],
+  quote:
+    '“Tôi không có tham vọng trở thành người biết tất cả. Tôi chỉ có một cam kết đơn giản mà tôi giữ như một nguyên tắc sống: dù ở vị trí nào, tôi sẽ luôn đặt câu hỏi đúng hơn, hiểu sâu hơn những gì được nói trên bề mặt và đủ can đảm để nói ra điều mình tin là đúng, dù điều đó không bao giờ tiện để nghe.”',
+  quoteAttribution: 'Trương Thế Bách (Brian) · Hà Nội, 2026',
+  curiosities: [
+    'Đặt câu hỏi ngược dòng',
+    'Thiết kế web & Pixel Art',
+    'Game Arcade cổ điển (Snake, Jumpman)',
+    'Văn hóa Việt Nam & Đạo Mẫu',
+    'Tâm lý học hành vi',
+    'Viết luận & kể chuyện',
+    'Địa chính trị & Lịch sử',
+    'Tự tạo công cụ nhỏ giúp bạn bè',
+  ],
+  everydayPieces: [
+    'Sinh ngày 29/06/2005 (Cự Giải)',
+    'Lớn lên tại Quảng Ninh · THPT Lê Chân',
+    'Sống và học tập tại phố Chùa Láng, Hà Nội',
+    'Học để đối mặt, không phải để thi',
+    'Tin vào sự tử tế và tiêu chuẩn cá nhân',
+    'Thích biến ý tưởng đêm khuya thành sản phẩm thật',
+  ],
+};
+
+export const HUMAN_CHAPTERS: ChapterItem[] = [
+  {
+    number: '01',
+    slug: 'human-origin-quang-ninh',
+    kicker: 'ORIGIN · 2005',
+    title: 'Từ Quảng Ninh đến phố Chùa Láng',
+    org: 'Quảng Ninh → Hà Nội',
+    period: '2005 – Hiện tại',
+    secondaryTag: 'Cội nguồn',
+    image: '/images/brian-editorial.jpg',
+    summary:
+      'Hành trình trưởng thành của một cậu học sinh sinh năm 2005 từ Trường Tiểu học Tràng An, THPT Lê Chân (Quảng Ninh) tới những năm tháng đại học sôi nổi tại Hà Nội.',
+    metrics: [
+      { label: 'Ngày sinh', value: '29 / 06 / 2005' },
+      { label: 'Quê hương', value: 'Quảng Ninh' },
+      { label: 'Hiện tại', value: 'Hà Nội, Việt Nam' },
+    ],
+    sections: [
+      {
+        id: 'roots',
+        label: 'Cội nguồn',
+        heading: 'Lớn lên cùng sự tò mò không yên',
+        body: [
+          'Sinh ra ngày 29/06/2005, lớn lên tại Quảng Ninh và trưởng thành qua những năm tháng ở THPT Lê Chân, tôi mang theo lên Hà Nội không phải một bản kế hoạch hoàn hảo, mà là sự tò mò bền bỉ về cách thế giới thực sự vận hành.',
+          'Phố Chùa Láng trở thành nơi giao nhau của hai thế giới song song trong tôi — nơi tôi học cách lắng nghe nhiều góc nhìn trái ngược mà không đánh mất chính kiến của mình.',
+        ],
+        highlight: true,
+      },
+    ],
+  },
+  {
+    number: '02',
+    slug: 'human-the-persistent-question',
+    kicker: 'THE QUESTION',
+    title: 'Câu hỏi dai dẳng chưa bao giờ cũ',
+    org: 'Triết lý sống',
+    period: 'Tự sự cá nhân',
+    secondaryTag: 'Tư duy',
+    image: '/images/brian-hero.jpg',
+    summary:
+      'Tại sao những quyết định trông rất đẹp trên giấy tờ lại có thể tạo ra những hậu quả tệ trong đời thực? Câu hỏi khởi đầu mọi lựa chọn của Bách.',
+    metrics: [
+      { label: 'Khởi điểm', value: 'Một câu hỏi dai dẳng' },
+      { label: 'Góc nhìn', value: 'Luật chơi × Con số' },
+      { label: 'Tinh thần', value: 'Không sống trong 1 chiếc hộp' },
+    ],
+    sections: [
+      {
+        id: 'question',
+        label: 'Khởi điểm',
+        heading: 'Không có khoảnh khắc khai sáng nào cả',
+        body: [
+          'Tôi không bắt đầu hành trình này từ một khoảnh khắc khai sáng. Không có buổi sáng nào tôi thức dậy và biết mình sinh ra để làm gì. Thay vào đó, tôi lớn lên cùng với một câu hỏi dai dẳng mà tôi chưa bao giờ thực sự thoát ra được: tại sao những quyết định tốt trên giấy tờ lại có thể tạo ra những hậu quả tệ trong đời thực?',
+          'Câu hỏi đó dẫn tôi đến kinh tế học. Và khi tôi nhận ra rằng kinh tế học mà không có ngoại giao thì chỉ là những con số mồ côi, nó lại dẫn tôi đến quan hệ quốc tế. Vì thế giới chưa bao giờ vận hành theo từng ngăn kiến thức tách rời.',
+        ],
+        highlight: true,
+      },
+    ],
+  },
+  {
+    number: '03',
+    slug: 'human-learn-to-face-reality',
+    kicker: 'UNLEARNING',
+    title: 'Học để đối mặt, không phải để thi',
+    org: 'Trưởng thành từ thực tế',
+    period: '2024 – 2026',
+    secondaryTag: 'Bản lĩnh',
+    image: '/images/fyt-stage.jpg',
+    summary:
+      'Khoảnh khắc nhận ra sự chặt chẽ trong tư duy không phải để gây ấn tượng hay lấy điểm, mà là trách nhiệm với những người chịu ảnh hưởng từ quyết định của mình.',
+    metrics: [
+      { label: 'Bài học lớn', value: 'Sự chặt chẽ là trách nhiệm' },
+      { label: 'Thái độ', value: 'Dám học lại từ đầu' },
+      { label: 'Trưởng thành', value: 'Chịu trách nhiệm không lưới đỡ' },
+    ],
+    sections: [
+      {
+        id: 'unlearn',
+        label: 'Học lại',
+        heading: 'Khi không còn chỗ cho sự mơ hồ dễ thương',
+        body: [
+          'Có những giai đoạn tôi bước vào môi trường mới với đầu óc đầy lý thuyết và nhanh chóng nhận ra mình phải học lại từ đầu. Khi từng câu chữ mình viết có thể ảnh hưởng đến một quyết định thực sự, không còn chỗ cho sự mơ hồ dễ thương như trong bài thi nữa.',
+          'Từ đó tôi hiểu ra một điều rất giản dị: tiềm năng không phải là thứ ta tự tuyên bố, mà là thứ được chứng minh qua những lần dám nhận trách nhiệm ngay cả khi không có ai sửa bài giúp mình.',
+        ],
+        highlight: true,
+      },
+    ],
+  },
+  {
+    number: '04',
+    slug: 'human-quiet-empathy',
+    kicker: 'EMPATHY',
+    title: 'Viết về nỗi cô đơn của thế hệ mình',
+    org: 'Góc nhìn nhân văn',
+    period: '2026',
+    secondaryTag: 'Đồng cảm',
+    image: '/images/uflp-ceyc.jpg',
+    summary:
+      'Giữa những chủ đề vĩ mô về AI, kinh tế tuần hoàn và địa chính trị, Bách dành một nghiên cứu độc lập để lắng nghe con đường tâm lý từ cô đơn đến trầm cảm ở sinh viên Việt Nam.',
+    metrics: [
+      { label: 'Chủ đề', value: 'Sức khỏe tinh thần sinh viên' },
+      { label: 'Góc tiếp cận', value: 'Khoa học × Thấu cảm' },
+      { label: 'Giá trị', value: 'Con người là trung tâm' },
+    ],
+    sections: [
+      {
+        id: 'empathy',
+        label: 'Lắng nghe',
+        heading: 'Sau mọi biểu đồ luôn là con người thật',
+        body: [
+          'Người ta hay nghĩ một người làm dữ liệu và phân tích sẽ khô khan. Nhưng với tôi, dữ liệu chỉ có ý nghĩa khi nó giúp ta nhìn thấy rõ hơn những điều con người đang âm thầm trải qua.',
+          'Đó là lý do tôi viết công trình độc giả duy nhất về con đường tâm lý từ cảm giác cô đơn đến trầm cảm ở sinh viên đại học Việt Nam — như một cách để gọi tên đúng những áp lực vô hình mà chính thế hệ mình đang gánh trên vai.',
+        ],
+        highlight: true,
+      },
+    ],
+  },
+  {
+    number: '05',
+    slug: 'human-playful-builder',
+    kicker: 'PLAYFUL SOUL',
+    title: 'Sau giờ làm: Pixel Art, Arcade & Văn hóa Việt',
+    org: 'Thế giới riêng của Brian',
+    period: 'Đời thường',
+    secondaryTag: 'Sáng tạo',
+    image: '/images/grad-invite.png',
+    summary:
+      'Một phiên bản rất đời thường và vui tính của Bách: tự vẽ thiệp tốt nghiệp pixel-art "Bạn là ai za? Mở thiệp nheee.", code game Snake 1982, Jumpman và tìm hiểu Đạo Mẫu Việt Nam.',
+    metrics: [
+      { label: 'Sở thích', value: 'Pixel Art & Web Apps' },
+      { label: 'Giải trí', value: 'Retro Arcade 1982' },
+      { label: 'Bản sắc', value: 'Yêu văn hóa Việt Nam' },
+    ],
+    sections: [
+      {
+        id: 'playful',
+        label: 'Đời thường',
+        heading: 'Nghiêm túc với công việc, nhưng không đánh mất sự hóm hỉnh',
+        body: [
+          'Nếu mở laptop của tôi vào một buổi tối muộn, bên cạnh các mô hình dữ liệu và bản thảo khoa học, bạn sẽ thấy một tấm thiệp mời tốt nghiệp phong cách pixel-art ghi dòng chữ: "Bạn là ai za? Mở thiệp nheee.", vài tựa game arcade tự làm như Snake 1982 hay Jumpman, và cả những cuốn sách về Đạo Mẫu Việt Nam.',
+          'Tôi thích cảm giác tự tay làm ra một thứ nhỏ xinh khiến bạn bè mỉm cười — vì sự sáng tạo thực sự luôn bắt đầu từ niềm vui hồn nhiên như thế.',
+        ],
+        highlight: true,
+      },
+    ],
+  },
+  {
+    number: '06',
+    slug: 'human-simple-pledge',
+    kicker: 'THE PLEDGE',
+    title: 'Một lời cam kết giản dị với bản thân',
+    org: 'Nguyên tắc sống',
+    period: 'Suốt hành trình',
+    secondaryTag: 'Cam kết',
+    image: '/images/brian-editorial.jpg',
+    summary:
+      'Không tham vọng biết tất cả — chỉ giữ vững sự trung thực trí tuệ, đặt câu hỏi đúng hơn và đủ can đảm nói ra điều mình tin là đúng.',
+    metrics: [
+      { label: 'Nguyên tắc 01', value: 'Đặt câu hỏi đúng hơn' },
+      { label: 'Nguyên tắc 02', value: 'Hiểu sâu hơn bề mặt' },
+      { label: 'Nguyên tắc 03', value: 'Can đảm nói điều đúng' },
+    ],
+    sections: [
+      {
+        id: 'pledge',
+        label: 'Cam kết',
+        heading: 'Giữ chuẩn mực ngay cả khi không ai nhìn thấy',
+        body: [
+          'Tôi không có tham vọng trở thành người biết tất cả. Tôi chỉ có một cam kết đơn giản mà tôi giữ như một nguyên tắc sống: dù ở vị trí nào, tôi sẽ luôn đặt câu hỏi đúng hơn, hiểu sâu hơn những gì được nói trên bề mặt và đủ can đảm để nói ra điều mình tin là đúng, dù điều đó không bao giờ tiện để nghe.',
+          'Những cá nhân trưởng thành không được tạo nên chỉ bởi tài năng, mà bởi cơ hội — và sự dũng cảm dùng cơ hội đó cho điều gì lớn hơn chính bản thân mình.',
+        ],
+        highlight: true,
+      },
+    ],
+  },
+];
+
+export const HUMAN_DROPS: HighlightDrop[] = [
+  {
+    chapterSlug: 'human-origin-quang-ninh',
+    kicker: 'LÁT CẮT 01 · KHOẢNH KHẮC',
+    title: 'Đứng giữa những người đồng hành',
+    image: '/images/brian-editorial.jpg',
+    objectPosition: '50% 20%',
+  },
+  {
+    chapterSlug: 'human-playful-builder',
+    kicker: 'LÁT CẮT 05 · PIXEL ART',
+    title: 'Thiệp tốt nghiệp "Bạn là ai za?"',
+    image: '/images/grad-invite.png',
+    objectPosition: '50% 50%',
+  },
+  {
+    chapterSlug: 'human-quiet-empathy',
+    kicker: 'LÁT CẮT 04 · NĂNG LƯỢNG',
+    title: 'Giữ sự ấm áp sau những con số',
+    image: '/images/uflp-ceyc.jpg',
+    objectPosition: '50% 24%',
+  },
+];
