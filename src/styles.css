@@ -1438,9 +1438,9 @@ textarea {
 
 .story-block p {
   margin: 0 0 14px;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: calc(1.12rem * var(--lyric-scale, 1));
-  line-height: 1.82;
+  font-family: 'Lora', Georgia, serif;
+  font-size: calc(1.1rem * var(--lyric-scale, 1));
+  line-height: 1.85;
   color: #f3ecff;
 }
 
@@ -1475,9 +1475,10 @@ body[data-era='editorial-dossier'] .about-copy h2,
 body[data-era='editorial-dossier'] .section-heading h2,
 body[data-era='editorial-dossier'] .contact-card h2,
 body[data-era='editorial-dossier'] .hero-card-content h2 {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: 'Playfair Display', 'Lora', serif;
   font-weight: 700;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
+  line-height: 1.06;
 }
 
 body[data-era='editorial-dossier'] .hero-copy h1 span {
