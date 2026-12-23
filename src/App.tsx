@@ -338,7 +338,7 @@ export function App() {
 
               <aside className="hero-card">
                 <img
-                  src={isHumanMode ? '/images/brian-editorial.jpg' : '/images/brian-hero.jpg'}
+                  src={isHumanMode ? '/images/brian-human-hero.jpg' : '/images/brian-hero.jpg'}
                   alt="Trương Thế Bách (Brian)"
                   className="hero-card-img"
                 />

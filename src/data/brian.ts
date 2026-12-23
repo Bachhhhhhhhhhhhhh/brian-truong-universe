@@ -362,7 +362,7 @@ export const CHAPTERS: ChapterItem[] = [
     org: 'DAV · Class QHQT50C1',
     period: '2023 – May 2027',
     secondaryTag: 'Diplomacy',
-    image: '/images/grad-invite.png',
+    image: '/images/brian-dav-forum.jpg',
     summary:
       'B.A. in International Relations, Outstanding Research Award, Sinh Viên 5 Tốt, and External Relations for the DAV Student Union.',
     metrics: [
@@ -438,7 +438,7 @@ export const CHAPTERS: ChapterItem[] = [
     org: 'ECRA · Wiley · SR-ICYREB · VEAM',
     period: '2025 – 2026',
     secondaryTag: 'Best Paper',
-    image: '/images/journal-aiml.jpg',
+    image: '/images/brian-vox-award.jpg',
     summary:
       '14+ peer-reviewed works spanning social commerce (Elsevier ECRA), Wiley Q1/Q2 manuscripts, semiconductor diplomacy, AI governance, and Best Paper at VEAM 2025.',
     metrics: [
@@ -512,7 +512,7 @@ export const CHAPTERS: ChapterItem[] = [
     org: 'Web3 Ideathon Top 5 · Best MVP',
     period: '2025',
     secondaryTag: 'Best MVP',
-    image: '/images/uflp-ceyc.jpg',
+    image: '/images/brian-stage-mic.jpg',
     summary:
       'Financial & Data Analyst for an AI-assisted circular supply chain & waste-sorting gamification platform piloted across 5,200 households.',
     metrics: [
@@ -549,7 +549,7 @@ export const CHAPTERS: ChapterItem[] = [
     org: 'HanoiDate · O2O Platform',
     period: '2025',
     secondaryTag: 'Co-Founder',
-    image: '/images/brian-hero.jpg',
+    image: '/images/brian-vtv3-team.jpg',
     summary:
       'Co-founded a profitable O2O experience platform in Hanoi generating VND 150M revenue and VND 48M net profit in its first month post-MVP.',
     metrics: [
@@ -606,24 +606,24 @@ export const CHAPTERS: ChapterItem[] = [
 export const HIGHLIGHT_DROPS: HighlightDrop[] = [
   {
     chapterSlug: 'fci-digital-success-specialist',
-    kicker: 'CHAPTER 01 · CURRENT ROLE',
-    title: 'FCI — Digital Success Specialist',
-    image: '/images/fyt-stage.jpg',
+    kicker: 'CHAPTER 01 · ON STAGE',
+    title: 'Speaking & Leading from the Front',
+    image: '/images/brian-stage-mic.jpg',
+    objectPosition: '50% 24%',
+  },
+  {
+    chapterSlug: 'dav-international-relations',
+    kicker: 'CHAPTER 07 · DIPLOMACY',
+    title: 'Diplomatic Academy of Vietnam Forum',
+    image: '/images/brian-dav-forum.jpg',
     objectPosition: '50% 22%',
   },
   {
-    chapterSlug: 'ai-circular-economy-journal',
-    kicker: 'CHAPTER 08 · PUBLICATION',
-    title: 'Applied AI & Circular Economy',
-    image: '/images/journal-aiml.jpg',
-    objectPosition: '50% 20%',
-  },
-  {
-    chapterSlug: 'ftu-international-economics',
-    kicker: 'CHAPTER 06 · COMMUNITY',
-    title: 'Circular Economy & Global Stage',
-    image: '/images/uflp-ceyc.jpg',
-    objectPosition: '50% 24%',
+    chapterSlug: 'elsevier-scopus-research-portfolio',
+    kicker: 'CHAPTER 09 · HONORS',
+    title: 'VOX Bilingual Stage & Awards',
+    image: '/images/brian-vox-award.jpg',
+    objectPosition: '50% 22%',
   },
 ];
 
@@ -698,7 +698,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
     org: 'Quảng Ninh → Hà Nội',
     period: '2005 – Hiện tại',
     secondaryTag: 'Cội nguồn',
-    image: '/images/brian-editorial.jpg',
+    image: '/images/brian-human-hero.jpg',
     summary:
       'Hành trình trưởng thành của một cậu học sinh sinh năm 2005 từ Trường Tiểu học Tràng An, THPT Lê Chân (Quảng Ninh) tới những năm tháng đại học sôi nổi tại Hà Nội.',
     metrics: [
@@ -727,7 +727,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
     org: 'Triết lý sống',
     period: 'Tự sự cá nhân',
     secondaryTag: 'Tư duy',
-    image: '/images/brian-hero.jpg',
+    image: '/images/brian-stage-mic.jpg',
     summary:
       'Tại sao những quyết định trông rất đẹp trên giấy tờ lại có thể tạo ra những hậu quả tệ trong đời thực? Câu hỏi khởi đầu mọi lựa chọn của Bách.',
     metrics: [
@@ -785,7 +785,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
     org: 'Góc nhìn nhân văn',
     period: '2026',
     secondaryTag: 'Đồng cảm',
-    image: '/images/uflp-ceyc.jpg',
+    image: '/images/brian-vanmieu-friends.jpg',
     summary:
       'Giữa những chủ đề vĩ mô về AI, kinh tế tuần hoàn và địa chính trị, Bách dành một nghiên cứu độc lập để lắng nghe con đường tâm lý từ cô đơn đến trầm cảm ở sinh viên Việt Nam.',
     metrics: [
@@ -843,7 +843,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
     org: 'Nguyên tắc sống',
     period: 'Suốt hành trình',
     secondaryTag: 'Cam kết',
-    image: '/images/brian-editorial.jpg',
+    image: '/images/brian-vtv3-team.jpg',
     summary:
       'Không tham vọng biết tất cả — chỉ giữ vững sự trung thực trí tuệ, đặt câu hỏi đúng hơn và đủ can đảm nói ra điều mình tin là đúng.',
     metrics: [
@@ -869,10 +869,17 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
 export const HUMAN_DROPS: HighlightDrop[] = [
   {
     chapterSlug: 'human-origin-quang-ninh',
-    kicker: 'LÁT CẮT 01 · KHOẢNH KHẮC',
-    title: 'Đứng giữa những người đồng hành',
-    image: '/images/brian-editorial.jpg',
-    objectPosition: '50% 20%',
+    kicker: 'LÁT CẮT 01 · VĂN MIẾU HÀ NỘI',
+    title: 'Nắng chiều bên những người bạn',
+    image: '/images/brian-vanmieu-friends.jpg',
+    objectPosition: '50% 30%',
+  },
+  {
+    chapterSlug: 'human-simple-pledge',
+    kicker: 'LÁT CẮT 06 · TUỔI TRẺ',
+    title: 'Sinh Viên Thế Hệ Mới cùng đồng đội',
+    image: '/images/brian-vtv3-team.jpg',
+    objectPosition: '50% 35%',
   },
   {
     chapterSlug: 'human-playful-builder',
@@ -880,12 +887,5 @@ export const HUMAN_DROPS: HighlightDrop[] = [
     title: 'Thiệp tốt nghiệp "Bạn là ai za?"',
     image: '/images/grad-invite.png',
     objectPosition: '50% 50%',
-  },
-  {
-    chapterSlug: 'human-quiet-empathy',
-    kicker: 'LÁT CẮT 04 · NĂNG LƯỢNG',
-    title: 'Giữ sự ấm áp sau những con số',
-    image: '/images/uflp-ceyc.jpg',
-    objectPosition: '50% 24%',
   },
 ];
