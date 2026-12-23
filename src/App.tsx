@@ -94,10 +94,10 @@ export function App() {
       setFeedback({ type: 'error', text: 'Please enter a valid email address.' });
       return;
     }
-    if (trimmedMessage.length < 10) {
+    if (trimmedMessage.length < 2) {
       setFeedback({
         type: 'error',
-        text: 'Please write a short message (at least 10 characters).',
+        text: 'Please write a short message.',
       });
       return;
     }
@@ -112,7 +112,7 @@ export function App() {
     setFeedback(null);
 
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${BRIAN_PROFILE.email}`, {
+      const res = await fetch('/api/signal', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -122,20 +122,24 @@ export function App() {
           name: trimmedName,
           email: trimmedEmail,
           message: trimmedMessage,
-          _replyto: trimmedEmail,
-          _subject: `[Brian's Universe] New Signal from ${trimmedName}`,
-          _template: 'table',
-          _captcha: 'false',
         }),
       });
 
       const data = (await res.json().catch(() => null)) as {
-        success?: string | boolean;
+        ok?: boolean;
+        needsActivation?: boolean;
         message?: string;
       } | null;
 
-      if (!res.ok || data?.success === 'false' || data?.success === false) {
-        throw new Error(data?.message || 'Unable to deliver email right now.');
+      if (!res.ok || !data?.ok) {
+        setFeedback({
+          type: 'error',
+          text:
+            data?.message ||
+            `Direct delivery couldn't connect right now. Click below to open your mail app and send directly to ${BRIAN_PROFILE.email}.`,
+          mailtoHref: data?.needsActivation ? undefined : mailtoHref,
+        });
+        return;
       }
 
       setFeedback({
@@ -580,7 +584,7 @@ export function App() {
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Share a note, opportunity, or research idea..."
                       required
-                      minLength={10}
+                      minLength={2}
                     />
                   </div>
                   <button type="submit" className="submit-signal" disabled={isSending}>

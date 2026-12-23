@@ -999,6 +999,15 @@ textarea {
   box-shadow: 0 0 0 4px rgba(125, 231, 255, 0.12);
 }
 
+.field-group input:-webkit-autofill,
+.field-group input:-webkit-autofill:hover,
+.field-group input:-webkit-autofill:focus,
+.field-group textarea:-webkit-autofill {
+  -webkit-text-fill-color: var(--text);
+  -webkit-box-shadow: 0 0 0 1000px #140c2e inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
 .submit-signal {
   display: inline-flex;
   align-items: center;
