@@ -157,7 +157,7 @@ export function App() {
 
       setFeedback({
         type: 'ok',
-        text: `Signal delivered straight to ${BRIAN_PROFILE.email}! Thank you, ${trimmedName} — Brian will reply to ${trimmedEmail} soon.`,
+        text: `Signal delivered straight to ${BRIAN_PROFILE.email}! Thank you, ${trimmedName}. Brian will reply to ${trimmedEmail} soon.`,
       });
       setName('');
       setEmail('');
@@ -451,7 +451,7 @@ export function App() {
                   <h2>{isHumanMode ? 'Những lát cắt con người' : "Brian's Universe"}</h2>
                   <p>
                     {isHumanMode
-                      ? '6 lát cắt rất thật về cách Bách lớn lên, suy nghĩ, tự học lại từ đầu, đồng cảm với thế hệ mình và giữ trọn một nguyên tắc sống giản dị — không phải bản CV, mà là một cuốn nhật ký mở.'
+                      ? '6 lát cắt rất thật về cách Bách lớn lên, suy nghĩ, tự học lại từ đầu, đồng cảm với thế hệ mình và giữ trọn một nguyên tắc sống giản dị. Không phải bản CV, mà là một cuốn nhật ký mở.'
                       : '13 defining chapters across AI & cloud digital success, corporate supply chain, technology leadership, banking analytics, public policy, peer-reviewed research, and ventures.'}
                   </p>
                 </div>

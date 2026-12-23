@@ -51,7 +51,7 @@ export const BRIAN_PROFILE = {
   heroLine1: 'Trương Thế Bách',
   heroLine2: "opens Brian's Universe.",
   heroLead:
-    'Brian / Digital Success Specialist at FCI (FPT Smart Cloud) · Dual-degree candidate in International Economics (FTU) × International Relations (DAV) — bridging AI cloud adoption, supply chain analytics, and 14+ published works.',
+    'Brian / Digital Success Specialist at FCI (FPT Smart Cloud) · Dual-degree candidate in International Economics (FTU) × International Relations (DAV), bridging AI cloud adoption, supply chain analytics, and 14+ published works.',
   heroCardBadge: 'Profile · 2005',
   heroCardTitle: "Brian's Universe",
   heroCardSummary:
@@ -82,11 +82,11 @@ export const BRIAN_PROFILE = {
       icon: 'rocket' as const,
       title: 'Research with spine',
       description:
-        '14+ publications across Elsevier, Scopus, Applied AI & ML, SR-ICYREB, and VEAM — testing every model against real policy friction.',
+        '14+ publications across Elsevier, Scopus, Applied AI & ML, SR-ICYREB, and VEAM, testing every model against real policy friction.',
     },
   ],
   quote:
-    '“Thị trường được định hình bởi địa chính trị. Đàm phán được quyết định bởi người hiểu cả luật chơi lẫn con số — và tôi chọn học cách nói cả hai thứ ngôn ngữ đó cùng một lúc.”',
+    '“Thị trường được định hình bởi địa chính trị. Đàm phán được quyết định bởi người hiểu cả luật chơi lẫn con số, và tôi chọn học cách nói cả hai thứ ngôn ngữ đó cùng một lúc.”',
   quoteAttribution: 'Trương Thế Bách (Brian) · Nguyễn Cơ Thạch Essay, Hanoi 2026',
   certifications: [
     'AWS Certified Data Analytics – Specialty (2026)',
@@ -122,7 +122,7 @@ export const CHAPTERS: ChapterItem[] = [
     number: '01',
     slug: 'fci-digital-success-specialist',
     kicker: 'CURRENT ROLE · AI & CLOUD',
-    title: 'FCI (FPT Smart Cloud) — Digital Success Specialist',
+    title: 'FCI (FPT Smart Cloud): Digital Success Specialist',
     org: 'FCI · FPT Smart Cloud · Hanoi',
     period: 'Current',
     secondaryTag: 'FCI · FPT',
@@ -140,7 +140,7 @@ export const CHAPTERS: ChapterItem[] = [
         label: 'Context',
         heading: 'Bridging AI Infrastructure & Real-World Adoption',
         body: [
-          'As a Digital Success Specialist at FCI (FPT Smart Cloud), I sit at the intersection of product, developers, and enterprise users—turning powerful AI and cloud capabilities into intuitive, high-impact workflows.',
+          'As a Digital Success Specialist at FCI (FPT Smart Cloud), I sit at the intersection of product, developers, and enterprise users, turning powerful AI and cloud capabilities into intuitive, high-impact workflows.',
           'Building on my background in data engineering, business analysis, and technical documentation (including FPT Token Factory developer guides), I focus on helping users onboard smoothly, realize measurable value faster, and scale digital transformation.',
         ],
         highlight: true,
@@ -150,7 +150,7 @@ export const CHAPTERS: ChapterItem[] = [
         label: 'Execution',
         heading: 'Customer Journey, Technical Content & Ecosystem Growth',
         body: [
-          'Combine analytical rigor with clear communication—translating complex cloud and AI platform capabilities into actionable onboarding paths, technical enablement assets, and data-backed adoption metrics.',
+          'Combine analytical rigor with clear communication, translating complex cloud and AI platform capabilities into actionable onboarding paths, technical enablement assets, and data-backed adoption metrics.',
           'Partner cross-functionally with engineering, product, and growth teams to close user feedback loops and continuously elevate digital experience.',
         ],
       },
@@ -160,7 +160,7 @@ export const CHAPTERS: ChapterItem[] = [
     number: '02',
     slug: 'honda-vietnam-bmlg',
     kicker: 'LOGISTICS & OPS',
-    title: 'Honda Vietnam — BMLG Future Associate',
+    title: 'Honda Vietnam: BMLG Future Associate',
     org: 'Honda Vietnam Co., Ltd.',
     period: 'Jul 2026 – Sep 2026',
     secondaryTag: 'Honda VN',
@@ -179,7 +179,7 @@ export const CHAPTERS: ChapterItem[] = [
         heading: 'Inside Logistics Business Management (BMLG)',
         body: [
           'Selected for the Honda Vietnam Future Associate 2026 (Season 2) program inside the Logistics Business Management (BMLG) department in Phuc Yen, Phu Tho.',
-          'Rather than observing from the sidelines, I stepped directly into Northern Vietnam warehouse peak-season pressure—where physical inventory surged up to 67,641 units against a 17,680-unit base warehouse capacity.',
+          'Rather than observing from the sidelines, I stepped directly into Northern Vietnam warehouse peak-season pressure, where physical inventory surged up to 67,641 units against a 17,680-unit base warehouse capacity.',
         ],
       },
       {
@@ -213,7 +213,7 @@ export const CHAPTERS: ChapterItem[] = [
     secondaryTag: 'Leadership',
     image: '/images/brian-editorial.jpg',
     summary:
-      'Head of Technology, Data & Business Analysis — directing Agile product roadmaps, data architecture, and LightGBM forecasting pipelines.',
+      'Head of Technology, Data & Business Analysis, directing Agile product roadmaps, data architecture, and LightGBM forecasting pipelines.',
     metrics: [
       { label: 'Role', value: 'Head of Tech & Data' },
       { label: 'Stack', value: 'Python · SQL · LightGBM' },
@@ -226,7 +226,7 @@ export const CHAPTERS: ChapterItem[] = [
         heading: 'Owning Outcomes Without a Safety Net',
         body: [
           'As Head of Technology, Data, and Business Analysis at ECOP Commerce & Services JSC, I stepped into a role demanding both technical depth and strategic accountability.',
-          'Here, there is no supervisor grading an exam—every product roadmap decision, data pipeline, and operational KPI directly impacts live e-commerce fulfillment.',
+          'Here, there is no supervisor grading an exam. Every product roadmap decision, data pipeline, and operational KPI directly impacts live e-commerce fulfillment.',
         ],
       },
       {
@@ -245,7 +245,7 @@ export const CHAPTERS: ChapterItem[] = [
     number: '04',
     slug: 'vietinbank-ba-da',
     kicker: 'DIGITAL BANKING',
-    title: 'VietinBank — Business & Data Analyst',
+    title: 'VietinBank: Business & Data Analyst',
     org: 'VietinBank · Hanoi',
     period: 'Nov 2025 – Mar 2026',
     secondaryTag: 'FinTech',
@@ -263,7 +263,7 @@ export const CHAPTERS: ChapterItem[] = [
         label: 'Context',
         heading: 'Precision Where Every Edge Case Matters',
         body: [
-          'At Vietnam Joint Stock Commercial Bank for Industry and Trade (VietinBank), a single ambiguity in business analysis is never just a lost point—it can cascade into a live operational failure.',
+          'At Vietnam Joint Stock Commercial Bank for Industry and Trade (VietinBank), a single ambiguity in business analysis is never just a lost point; it can cascade into a live operational failure.',
           'Banking taught me patience with precision and the craft of translating technical specifications into clear business decisions everyone can align on.',
         ],
       },
@@ -302,7 +302,7 @@ export const CHAPTERS: ChapterItem[] = [
         heading: 'Learning to Think for Real Decisions',
         body: [
           'I arrived at the Office of Sustainable Development (Ministry of Planning and Investment) full of classroom theory and quickly realized I had to relearn how rigor works in the real world.',
-          'Every internal brief I drafted carried senior leadership names at the top—leaving zero room for vague exam-style prose. Rigor stopped being a way to impress; it became a responsibility.',
+          'Every internal brief I drafted carried senior leadership names at the top, leaving zero room for vague exam-style prose. Rigor stopped being a way to impress; it became a responsibility.',
         ],
         highlight: true,
       },
@@ -321,7 +321,7 @@ export const CHAPTERS: ChapterItem[] = [
     number: '06',
     slug: 'ftu-international-economics',
     kicker: 'DUAL DEGREE · FTU',
-    title: 'Foreign Trade University — International Economics',
+    title: 'Foreign Trade University: International Economics',
     org: 'FTU · International Economics',
     period: '2024 – May 2027',
     secondaryTag: 'FTU',
@@ -376,7 +376,7 @@ export const CHAPTERS: ChapterItem[] = [
         label: 'Why Both?',
         heading: 'Speaking Both Languages at Once',
         body: [
-          'I chose to pursue International Economics at FTU and International Relations at DAV simultaneously—not to prove endurance, but because the real world does not operate in isolated silos.',
+          'I chose to pursue International Economics at FTU and International Relations at DAV simultaneously, not to prove endurance, but because the real world does not operate in isolated silos.',
           'Markets are shaped by geopolitics. Trade agreements carry consequences measured in millions of livelihoods. Core focus areas include International Economic Relations, Global Governance, Digital Competence, and International Negotiation.',
         ],
         highlight: true,
@@ -489,7 +489,7 @@ export const CHAPTERS: ChapterItem[] = [
         label: 'Fellowship',
         heading: 'Recognizing Real Standards',
         body: [
-          'Being selected nationally into FPT Young Talents (FYT) K26 is a reminder that potential is never something we declare for ourselves—it is earned in front of leaders who know the difference between good and truly great.',
+          'Being selected nationally into FPT Young Talents (FYT) K26 is a reminder that potential is never something we declare for ourselves. It is earned in front of leaders who know the difference between good and truly great.',
           'The fellowship combines full tuition support with direct mentorship from FPT executive leaders and a tight-knit community of builders across Vietnam.',
         ],
         highlight: true,
@@ -508,7 +508,7 @@ export const CHAPTERS: ChapterItem[] = [
     number: '11',
     slug: 'green-sort-circular-ai',
     kicker: 'CIRCULAR STARTUP',
-    title: 'Green Sort — AI & Gamification',
+    title: 'Green Sort: AI & Gamification',
     org: 'Web3 Ideathon Top 5 · Best MVP',
     period: '2025',
     secondaryTag: 'Best MVP',
@@ -545,7 +545,7 @@ export const CHAPTERS: ChapterItem[] = [
     number: '12',
     slug: 'hanoidate-o2o-venture',
     kicker: 'O2O VENTURE',
-    title: 'HanoiDate — Co-Founder (Finance & Data)',
+    title: 'HanoiDate: Co-Founder (Finance & Data)',
     org: 'HanoiDate · O2O Platform',
     period: '2025',
     secondaryTag: 'Co-Founder',
@@ -564,7 +564,7 @@ export const CHAPTERS: ChapterItem[] = [
         heading: 'Unit Economics from Day One',
         body: [
           'As Co-Founder overseeing Finance and Data, I built pricing models, unit-economics tracking, and cohort analytics from the ground up so the venture was profitable immediately after MVP launch.',
-          'Generated VND 150 million in revenue and VND 48 million in net profit during the very first month post-MVP across ~2,000 users—with 90% user satisfaction and 82% willingness to pay.',
+          'Generated VND 150 million in revenue and VND 48 million in net profit during the very first month post-MVP across ~2,000 users, with 90% user satisfaction and 82% willingness to pay.',
         ],
         highlight: true,
       },
@@ -632,7 +632,7 @@ export const HUMAN_PROFILE = {
   heroLine1: 'Trương Thế',
   heroLine2: 'Bách.',
   heroLead:
-    'Không chỉ là những con số, dự án hay bài nghiên cứu. Đây là con người đứng sau tất cả — một chàng trai Quảng Ninh sinh năm 2005, hay đặt câu hỏi ngược dòng, thích làm những sản phẩm nhỏ dễ thương và tin vào sự tử tế của tri thức.',
+    'Không chỉ là những con số, dự án hay bài nghiên cứu. Đây là con người đứng sau tất cả: một chàng trai Quảng Ninh sinh năm 2005, hay đặt câu hỏi ngược dòng, thích làm những sản phẩm nhỏ dễ thương và tin vào sự tử tế của tri thức.',
   heroCardBadge: 'Con người · 29.06.2005',
   heroCardTitle: 'The Human Side',
   heroCardSummary:
@@ -645,13 +645,13 @@ export const HUMAN_PROFILE = {
   aboutKicker: 'THE STORY',
   aboutHeading: 'Tôi không bắt đầu từ một khoảnh khắc khai sáng.',
   aboutBio:
-    'Không có buổi sáng nào tôi thức dậy và biết mình sinh ra để làm gì. Thay vào đó, tôi lớn lên cùng với một câu hỏi dai dẳng mà tôi chưa bao giờ thực sự thoát ra được: tại sao những quyết định tốt trên giấy tờ lại có thể tạo ra những hậu quả tệ trong đời thực? Câu hỏi đó giữ tôi luôn tỉnh táo trước mọi thứ chỉ đẹp trên bề mặt — và dẫn tôi đi tìm ý nghĩa thật sự sau từng con người, từng câu chuyện.',
+    'Không có buổi sáng nào tôi thức dậy và biết mình sinh ra để làm gì. Thay vào đó, tôi lớn lên cùng với một câu hỏi dai dẳng mà tôi chưa bao giờ thực sự thoát ra được: tại sao những quyết định tốt trên giấy tờ lại có thể tạo ra những hậu quả tệ trong đời thực? Câu hỏi đó giữ tôi luôn tỉnh táo trước mọi thứ chỉ đẹp trên bề mặt, và dẫn tôi đi tìm ý nghĩa thật sự sau từng con người, từng câu chuyện.',
   features: [
     {
       icon: 'sparkles' as const,
       title: 'Đứa trẻ của những câu hỏi',
       description:
-        'Không có tham vọng trở thành người biết tất cả — chỉ giữ một thói quen bền bỉ là luôn hỏi sâu thêm một lớp trước khi gật đầu tin vào điều gì.',
+        'Không có tham vọng trở thành người biết tất cả, chỉ giữ một thói quen bền bỉ là luôn hỏi sâu thêm một lớp trước khi gật đầu tin vào điều gì.',
     },
     {
       icon: 'orbit' as const,
@@ -663,7 +663,7 @@ export const HUMAN_PROFILE = {
       icon: 'rocket' as const,
       title: 'Sự đồng cảm thầm lặng',
       description:
-        'Ngay cả khi làm nghiên cứu độc lập, đề tài Bách chọn lại là nỗi cô đơn và trầm cảm ở sinh viên Việt Nam — vì sau mọi hệ thống luôn là cảm xúc của con người.',
+        'Ngay cả khi làm nghiên cứu độc lập, đề tài Bách chọn lại là nỗi cô đơn và trầm cảm ở sinh viên Việt Nam, vì sau mọi hệ thống luôn là cảm xúc của con người.',
     },
   ],
   quote:
@@ -713,7 +713,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
         heading: 'Lớn lên cùng sự tò mò không yên',
         body: [
           'Sinh ra ngày 29/06/2005, lớn lên tại Quảng Ninh và trưởng thành qua những năm tháng ở THPT Lê Chân, tôi mang theo lên Hà Nội không phải một bản kế hoạch hoàn hảo, mà là sự tò mò bền bỉ về cách thế giới thực sự vận hành.',
-          'Phố Chùa Láng trở thành nơi giao nhau của hai thế giới song song trong tôi — nơi tôi học cách lắng nghe nhiều góc nhìn trái ngược mà không đánh mất chính kiến của mình.',
+          'Phố Chùa Láng trở thành nơi giao nhau của hai thế giới song song trong tôi, nơi tôi học cách lắng nghe nhiều góc nhìn trái ngược mà không đánh mất chính kiến của mình.',
         ],
         highlight: true,
       },
@@ -800,7 +800,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
         heading: 'Sau mọi biểu đồ luôn là con người thật',
         body: [
           'Người ta hay nghĩ một người làm dữ liệu và phân tích sẽ khô khan. Nhưng với tôi, dữ liệu chỉ có ý nghĩa khi nó giúp ta nhìn thấy rõ hơn những điều con người đang âm thầm trải qua.',
-          'Đó là lý do tôi viết công trình độc giả duy nhất về con đường tâm lý từ cảm giác cô đơn đến trầm cảm ở sinh viên đại học Việt Nam — như một cách để gọi tên đúng những áp lực vô hình mà chính thế hệ mình đang gánh trên vai.',
+          'Đó là lý do tôi viết công trình độc giả duy nhất về con đường tâm lý từ cảm giác cô đơn đến trầm cảm ở sinh viên đại học Việt Nam, như một cách để gọi tên đúng những áp lực vô hình mà chính thế hệ mình đang gánh trên vai.',
         ],
         highlight: true,
       },
@@ -829,7 +829,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
         heading: 'Nghiêm túc với công việc, nhưng không đánh mất sự hóm hỉnh',
         body: [
           'Nếu mở laptop của tôi vào một buổi tối muộn, bên cạnh các mô hình dữ liệu và bản thảo khoa học, bạn sẽ thấy một tấm thiệp mời tốt nghiệp phong cách pixel-art ghi dòng chữ: "Bạn là ai za? Mở thiệp nheee.", vài tựa game arcade tự làm như Snake 1982 hay Jumpman, và cả những cuốn sách về Đạo Mẫu Việt Nam.',
-          'Tôi thích cảm giác tự tay làm ra một thứ nhỏ xinh khiến bạn bè mỉm cười — vì sự sáng tạo thực sự luôn bắt đầu từ niềm vui hồn nhiên như thế.',
+          'Tôi thích cảm giác tự tay làm ra một thứ nhỏ xinh khiến bạn bè mỉm cười, vì sự sáng tạo thực sự luôn bắt đầu từ niềm vui hồn nhiên như thế.',
         ],
         highlight: true,
       },
@@ -845,7 +845,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
     secondaryTag: 'Cam kết',
     image: '/images/brian-vtv3-team.jpg',
     summary:
-      'Không tham vọng biết tất cả — chỉ giữ vững sự trung thực trí tuệ, đặt câu hỏi đúng hơn và đủ can đảm nói ra điều mình tin là đúng.',
+      'Không tham vọng biết tất cả, chỉ giữ vững sự trung thực trí tuệ, đặt câu hỏi đúng hơn và đủ can đảm nói ra điều mình tin là đúng.',
     metrics: [
       { label: 'Nguyên tắc 01', value: 'Đặt câu hỏi đúng hơn' },
       { label: 'Nguyên tắc 02', value: 'Hiểu sâu hơn bề mặt' },
@@ -858,7 +858,7 @@ export const HUMAN_CHAPTERS: ChapterItem[] = [
         heading: 'Giữ chuẩn mực ngay cả khi không ai nhìn thấy',
         body: [
           'Tôi không có tham vọng trở thành người biết tất cả. Tôi chỉ có một cam kết đơn giản mà tôi giữ như một nguyên tắc sống: dù ở vị trí nào, tôi sẽ luôn đặt câu hỏi đúng hơn, hiểu sâu hơn những gì được nói trên bề mặt và đủ can đảm để nói ra điều mình tin là đúng, dù điều đó không bao giờ tiện để nghe.',
-          'Những cá nhân trưởng thành không được tạo nên chỉ bởi tài năng, mà bởi cơ hội — và sự dũng cảm dùng cơ hội đó cho điều gì lớn hơn chính bản thân mình.',
+          'Những cá nhân trưởng thành không được tạo nên chỉ bởi tài năng, mà bởi cơ hội, và sự dũng cảm dùng cơ hội đó cho điều gì lớn hơn chính bản thân mình.',
         ],
         highlight: true,
       },
