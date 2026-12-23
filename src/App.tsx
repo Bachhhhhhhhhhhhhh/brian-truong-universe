@@ -4,7 +4,9 @@ import {
   BookOpen,
   Compass,
   ExternalLink,
+  Facebook,
   Github,
+  Linkedin,
   Mail,
   MapPin,
   Orbit,
@@ -278,13 +280,22 @@ export function App() {
                     <span>Explore Constellation</span>
                   </a>
                   <a
+                    href={BRIAN_PROFILE.facebookUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="ghost-cta"
+                  >
+                    <Facebook size={17} />
+                    <span>Facebook</span>
+                  </a>
+                  <a
                     href={BRIAN_PROFILE.githubUrl}
                     target="_blank"
                     rel="noreferrer"
                     className="ghost-cta"
                   >
                     <Github size={17} />
-                    <span>GitHub Profile</span>
+                    <span>GitHub</span>
                   </a>
                 </div>
 
@@ -505,6 +516,24 @@ export function App() {
                       <Mail size={16} />
                       <span>{BRIAN_PROFILE.email}</span>
                     </a>
+                    <a
+                      href={BRIAN_PROFILE.facebookUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="contact-email"
+                    >
+                      <Facebook size={16} />
+                      <span>{BRIAN_PROFILE.facebookLabel}</span>
+                    </a>
+                    <a
+                      href={BRIAN_PROFILE.linkedinUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="contact-email"
+                    >
+                      <Linkedin size={16} />
+                      <span>{BRIAN_PROFILE.linkedinLabel}</span>
+                    </a>
                     <span className="contact-sub">
                       <Phone size={15} />
                       <span>{BRIAN_PROFILE.phone}</span>
@@ -594,6 +623,24 @@ export function App() {
             <span>Brian's Universe · FTU × DAV · {BRIAN_PROFILE.location}</span>
           </div>
           <div className="footer-links">
+            <a
+              href={BRIAN_PROFILE.facebookUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="footer-pill"
+            >
+              <Facebook size={15} />
+              <span>Facebook</span>
+            </a>
+            <a
+              href={BRIAN_PROFILE.linkedinUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="footer-pill"
+            >
+              <Linkedin size={15} />
+              <span>LinkedIn</span>
+            </a>
             <a
               href={BRIAN_PROFILE.githubUrl}
               target="_blank"
