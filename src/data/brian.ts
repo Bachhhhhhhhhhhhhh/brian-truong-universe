@@ -47,7 +47,7 @@ export const BRIAN_PROFILE = {
   heroLine1: 'Trương Thế Bách',
   heroLine2: "opens Brian's Universe.",
   heroLead:
-    'Brian / Digital Success Specialist at FCI (FPT Smart Cloud) · Dual-degree candidate in International Economics (FTU 3.80) × International Relations (DAV) — bridging AI cloud adoption, supply chain analytics, and 14+ published works.',
+    'Brian / Digital Success Specialist at FCI (FPT Smart Cloud) · Dual-degree candidate in International Economics (FTU) × International Relations (DAV) — bridging AI cloud adoption, supply chain analytics, and 14+ published works.',
   heroCardBadge: 'Profile · 2005',
   heroCardTitle: "Brian's Universe",
   heroCardSummary:
@@ -60,7 +60,7 @@ export const BRIAN_PROFILE = {
   aboutKicker: 'MISSION LOG',
   aboutHeading: 'Quantitative rigor, diplomatic clarity, and built for real-world impact.',
   aboutBio:
-    'Born in Quảng Ninh and based in Hanoi, Trương Thế Bách (Brian) is currently a Digital Success Specialist at FCI (FPT Smart Cloud) and a final-year dual-degree candidate in International Economics at Foreign Trade University (GPA 3.80/4.00, Top 5%, Scholarship GPA 4.00) and International Relations at the Diplomatic Academy of Vietnam (Class of 2027). Across FCI, Honda Vietnam, ECOP JSC, VietinBank, and the Ministry of Planning & Investment, he drives AI/cloud adoption and data-driven operations while publishing peer-reviewed research on AI, ESG, and circular value chains.',
+    'Born in Quảng Ninh and based in Hanoi, Trương Thế Bách (Brian) is currently a Digital Success Specialist at FCI (FPT Smart Cloud) and a final-year dual-degree candidate in International Economics at Foreign Trade University and International Relations at the Diplomatic Academy of Vietnam (Class of 2027). Across FCI, Honda Vietnam, ECOP JSC, VietinBank, and the Ministry of Planning & Investment, he drives AI/cloud adoption and data-driven operations while publishing peer-reviewed research on AI, ESG, and circular value chains.',
   features: [
     {
       icon: 'sparkles' as const,
@@ -317,26 +317,26 @@ export const CHAPTERS: ChapterItem[] = [
     number: '06',
     slug: 'ftu-international-economics',
     kicker: 'DUAL DEGREE · FTU',
-    title: 'Foreign Trade University — GPA 3.80',
+    title: 'Foreign Trade University — International Economics',
     org: 'FTU · International Economics',
     period: '2024 – May 2027',
-    secondaryTag: 'Top 5%',
+    secondaryTag: 'FTU',
     image: '/images/uflp-ceyc.jpg',
     summary:
-      'B.A. in International Economics (Top 5% of cohort, Scholarship GPA 4.00/4.00) and Vice Head of Academic Affairs (R&D) at Circular Economy Youth Club.',
+      'B.A. in International Economics (Minor: Business English) and Vice Head of Academic Affairs (R&D) at Circular Economy Youth Club (CEYC).',
     metrics: [
-      { label: 'Cumulative GPA', value: '3.80 / 4.00' },
-      { label: 'Scholarship GPA', value: '4.00 / 4.00' },
+      { label: 'Program', value: 'International Economics' },
+      { label: 'Minor', value: 'Business English' },
       { label: 'CEYC R&D', value: '100+ members' },
     ],
     sections: [
       {
         id: 'context',
         label: 'Academics',
-        heading: 'Quantitative Foundation at FTU',
+        heading: 'Quantitative & Economic Foundation at FTU',
         body: [
           'Pursuing a Bachelor of Economics in International Economics (Minor: Business English) at Foreign Trade University, Hanoi, graduating May 2027.',
-          'Earned straight A grades across quantitative core courses: Programming for Data Analysis (A), Econometrics (A), Probability & Mathematical Statistics (A), Financial Theory (A), E-commerce (A), and Research Methods (A).',
+          'Focused on quantitative and analytical foundations spanning Programming for Data Analysis, Econometrics, Probability & Mathematical Statistics, Financial Theory, E-commerce, and Research Methods.',
         ],
       },
       {
@@ -360,7 +360,7 @@ export const CHAPTERS: ChapterItem[] = [
     secondaryTag: 'Diplomacy',
     image: '/images/grad-invite.png',
     summary:
-      'B.A. in International Relations (GPA 3.53/4.00), Outstanding Research Award, Sinh Viên 5 Tốt, and External Relations for the DAV Student Union.',
+      'B.A. in International Relations, Outstanding Research Award, Sinh Viên 5 Tốt, and External Relations for the DAV Student Union.',
     metrics: [
       { label: 'Class & ID', value: 'QHQT50C1 · K50' },
       { label: 'Honors', value: 'Outstanding Research' },
@@ -373,7 +373,7 @@ export const CHAPTERS: ChapterItem[] = [
         heading: 'Speaking Both Languages at Once',
         body: [
           'I chose to pursue International Economics at FTU and International Relations at DAV simultaneously—not to prove endurance, but because the real world does not operate in isolated silos.',
-          'Markets are shaped by geopolitics. Trade agreements carry consequences measured in millions of livelihoods. Relevant coursework includes International Economic Relations (A), Global Governance (A), Digital Competence (A), and International Negotiation.',
+          'Markets are shaped by geopolitics. Trade agreements carry consequences measured in millions of livelihoods. Core focus areas include International Economic Relations, Global Governance, Digital Competence, and International Negotiation.',
         ],
         highlight: true,
       },
